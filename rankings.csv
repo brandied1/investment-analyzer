@@ -159,7 +159,7 @@ DTE,DTE Energy Company,137.9,28705687552.0,53
 DUK,Duke Energy Corporation (Holdin,131.91,102851321856.0,63
 DD,"DuPont de Nemours, Inc.",157.28,20844685312.0,60
 ETN,"Eaton Corporation, PLC",325.92,126619926528.0,58
-EBAY,eBay Inc.,113.33,49751871488.0,70
+EBAY,eBay Inc.,113.33,49751871488.0,65
 ECHO,EchoStar Corporation,88.77,25830129664.0,75
 ECL,Ecolab Inc.,311.67,87413399552.0,65
 EIX,Edison International,63.53,24445532160.0,58
@@ -333,7 +333,7 @@ NWS,News Corporation,29.25,15685954560.0,60
 NEE,"NextEra Energy, Inc.",84.95,178166153216.0,63
 NKE,"Nike, Inc.",37.32,55431725056.0,70
 NI,NiSource Inc,45.2,21681022976.0,55
-NDSN,Nordson Corporation,324.17,18056065024.0,58
+NDSN,Nordson Corporation,324.17,18062088192.0,58
 NSC,Norfolk Southern Corporation,327.4,73539502080.0,58
 NTRS,Northern Trust Corporation,169.35,30672302080.0,68
 NOC,Northrop Grumman Corporation,561.47,79764946944.0,70
@@ -396,7 +396,7 @@ HOOD,"Robinhood Markets, Inc.",67.92,61161365504.0,55
 ROK,"Rockwell Automation, Inc.",394.25,43272355840.0,65
 ROL,"Rollins, Inc.",38.37,18342596608.0,65
 ROP,"Roper Technologies, Inc.",484.45,47978201088.0,63
-ROST,"Ross Stores, Inc.",224.21,71922327552.0,65
+ROST,"Ross Stores, Inc.",224.21,71624589312.0,65
 RCL,Royal Caribbean Cruises Ltd.,315.35,84346961920.0,70
 RTX,RTX Corporation,198.48,267836948480.0,58
 SPGI,S&P Global Inc.,461.24,133713469440.0,58
@@ -441,7 +441,7 @@ TXN,Texas Instruments Incorporated,281.85,257546158080.0,65
 TPL,Texas Pacific Land Corporation,263.51,18175518720.0,75
 TXT,Textron Inc.,82.13,13912819712.0,68
 TMO,Thermo Fisher Scientific Inc,683.04,253077159936.0,58
-TJX,"TJX Companies, Inc. (The)",143.77,158143266816.0,65
+TJX,"TJX Companies, Inc. (The)",143.77,158823350272.0,65
 TKO,"TKO Group Holdings, Inc.",193.7,36531597312.0,50
 TSCO,Tractor Supply Company,40.01,20748132352.0,60
 TT,Trane Technologies plc,406.13,88899969024.0,75
@@ -481,7 +481,7 @@ VYLR,Vylor Inc.,70.58,47098249216.0,60
 WRB,W.R. Berkley Corporation,79.31,29464915968.0,73
 GWW,"W.W. Grainger, Inc.",1431.87,67031773184.0,65
 WAB,Westinghouse Air Brake Technolo,296.15,49694674944.0,58
-WMT,Walmart Inc.,133.13,1059459104768.0,65
+WMT,Walmart Inc.,133.13,1056219660288.0,65
 DIS,Walt Disney Company (The),127.24,217329696768.0,65
 WM,"Waste Management, Inc.",246.49,98013028352.0,55
 WAT,Waters Corporation,460.88,90578468864.0,60
