@@ -37,7 +37,7 @@ AON,Aon plc,321.61,68231868416.0,60
 APA,APA Corporation,39.98,13423524864.0,85
 APO,"Apollo Global Management, Inc. ",110.85,65449451520.0,50
 AAPL,Apple Inc.,338.65,4921323159552.0,65
-AMAT,"Applied Materials, Inc.",309.87,245912027136.0,75
+AMAT,"Applied Materials, Inc.",309.87,245912027136.0,80
 APP,Applovin Corporation,448.53,148607893504.0,65
 APTV,Aptiv PLC,36.34,7356308992.0,68
 ACGL,Arch Capital Group Ltd.,100.17,32607873024.0,78
@@ -100,7 +100,7 @@ CVX,Chevron Corporation,198.47,387265298432.0,78
 CMG,"Chipotle Mexican Grill, Inc.",40.01,50611646464.0,55
 CB,Chubb Limited,356.23,136108089344.0,78
 CHD,"Church & Dwight Company, Inc.",111.59,26338816000.0,58
-CIEN,Ciena Corporation,243.01,34460889088.0,65
+CIEN,Ciena Corporation,243.01,34446938112.0,65
 CI,The Cigna Group,258.95,68233990144.0,68
 CINF,Cincinnati Financial Corporatio,176.46,27088431104.0,78
 CTAS,Cintas Corporation,223.09,88583487488.0,65
@@ -121,16 +121,16 @@ COP,ConocoPhillips,128.37,151776346112.0,78
 ED,"Consolidated Edison, Inc.",116.56,43265204224.0,55
 STZ,"Constellation Brands, Inc.",143.57,24295522304.0,75
 CEG,Constellation Energy Corporatio,225.93,79438905344.0,63
-COO,"The Cooper Companies, Inc.",60.74,11550032896.0,65
+COO,"The Cooper Companies, Inc.",60.74,11372289024.0,65
 CPRT,"Copart, Inc.",32.02,27929843712.0,73
 GLW,Corning Incorporated,101.88,87759544320.0,58
 CPAY,"Corpay, Inc.",436.07,27896195072.0,60
 CSGP,"CoStar Group, Inc.",32.58,13108151296.0,60
-COST,Costco Wholesale Corporation,1048.88,465505517568.0,75
+COST,Costco Wholesale Corporation,1048.88,465493983232.0,75
 CRH,CRH PLC,90.43,60156813312.0,63
 CRWD,"CrowdStrike Holdings, Inc.",231.4,238480031744.0,60
 CCI,Crown Castle Inc.,85.61,36425445376.0,50
-CSX,CSX Corporation,48.37,89165168640.0,70
+CSX,CSX Corporation,48.37,89165168640.0,65
 CMI,Cummins Inc.,425.55,58300346368.0,70
 CVS,CVS Health Corporation,80.16,102562652160.0,68
 DHR,Danaher Corporation,222.37,156444147712.0,50
@@ -218,7 +218,7 @@ GPC,Genuine Parts Company,121.91,16807085056.0,50
 GILD,"Gilead Sciences, Inc.",166.23,206181466112.0,40
 GPN,Global Payments Inc.,86.78,22965094400.0,50
 GL,Globe Life Inc.,147.35,11116045312.0,68
-GDDY,GoDaddy Inc.,102.85,12473103360.0,60
+GDDY,GoDaddy Inc.,102.85,11705344000.0,60
 GS,"Goldman Sachs Group, Inc. (The)",792.53,228593074176.0,58
 HAL,Halliburton Company,27.82,23010654208.0,68
 HIG,"The Hartford Insurance Group, I",126.02,33699434496.0,85
@@ -260,7 +260,7 @@ INVH,Invitation Homes Inc.,27.24,15754284032.0,55
 IQV,"IQVIA Holdings, Inc.",255.74,42145951744.0,55
 IRM,Iron Mountain Incorporated (Del,102.46,30516049920.0,50
 JBHT,"J.B. Hunt Transport Services, I",221.88,20683370496.0,68
-JBL,Jabil Inc.,233.01,23994081280.0,60
+JBL,Jabil Inc.,233.01,23916554240.0,60
 JKHY,"Jack Henry & Associates, Inc.",153.46,10683687936.0,80
 J,Jacobs Solutions Inc.,149.75,17393723392.0,50
 JNJ,Johnson & Johnson,258.48,622241579008.0,65
@@ -326,12 +326,12 @@ NDAQ,"Nasdaq, Inc.",111.33,61784002560.0,58
 NTAP,"NetApp, Inc.",164.13,32078776320.0,70
 NFLX,"Netflix, Inc.",61.89,254140514304.0,70
 NEM,Newmont Corporation,108.16,112399138816.0,85
-NWSA,News Corporation,26.12,13997235200.0,65
-NWS,News Corporation,29.32,15712056320.0,60
+NWSA,News Corporation,26.12,13996165120.0,65
+NWS,News Corporation,29.32,15710856192.0,60
 NEE,"NextEra Energy, Inc.",80.04,167868383232.0,68
 NKE,"Nike, Inc.",34.16,50738147328.0,70
 NI,NiSource Inc,42.02,20155676672.0,55
-NDSN,Nordson Corporation,325.99,18157436928.0,58
+NDSN,Nordson Corporation,325.99,18163492864.0,58
 NSC,Norfolk Southern Corporation,320.57,72005369856.0,58
 NTRS,Northern Trust Corporation,154.38,27960967168.0,68
 NOC,Northrop Grumman Corporation,568.49,80762241024.0,70
