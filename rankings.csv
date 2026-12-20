@@ -81,7 +81,7 @@ CDNS,"Cadence Design Systems, Inc.",324.33,88989343744.0,75
 CPT,Camden Property Trust,96.89,9695751168.0,75
 COF,Capital One Financial Corporati,170.95,102832095232.0,60
 CAH,"Cardinal Health, Inc.",268.2,61990854656.0,50
-CCL,Carnival Corporation Ltd.,31.25,42019069952.0,75
+CCL,Carnival Corporation Ltd.,31.25,41718751232.0,75
 CARR,Carrier Global Corporation,49.19,40245297152.0,50
 CVNA,Carvana Co.,79.66,87885783040.0,65
 CASY,"Caseys General Stores, Inc.",775.7,28614834176.0,58
@@ -212,7 +212,7 @@ GEV,GE Vernova Inc.,817.66,216415846400.0,80
 GEN,Gen Digital Inc.,32.0,18984835072.0,60
 GNRC,Generac Holdlings Inc.,232.65,13723787264.0,68
 GD,General Dynamics Corporation,367.42,99285598208.0,73
-GIS,"General Mills, Inc.",29.93,16006563840.0,50
+GIS,"General Mills, Inc.",29.93,16009261056.0,50
 GM,General Motors Company,85.1,71786053632.0,45
 GPC,Genuine Parts Company,115.2,15882011648.0,50
 GILD,"Gilead Sciences, Inc.",156.56,194187395072.0,40
@@ -262,13 +262,13 @@ IRM,Iron Mountain Incorporated (Del,112.06,33375254528.0,50
 JBHT,"J.B. Hunt Transport Services, I",220.74,20577099776.0,68
 JBL,Jabil Inc.,312.96,32122761216.0,55
 JKHY,"Jack Henry & Associates, Inc.",152.39,10609195008.0,80
-J,Jacobs Solutions Inc.,145.85,16940732416.0,50
+J,Jacobs Solutions Inc.,145.85,16918642688.0,50
 JNJ,Johnson & Johnson,254.11,611721609216.0,65
 JCI,Johnson Controls International ,142.39,85462441984.0,65
 JPM,JP Morgan Chase & Co.,304.23,807916142592.0,68
 KDP,Keurig Dr Pepper Inc.,33.32,47568130048.0,50
 KEY,KeyCorp,17.91,18912598016.0,68
-KEYS,Keysight Technologies Inc.,332.78,56539320320.0,75
+KEYS,Keysight Technologies Inc.,332.78,56692539392.0,75
 KMB,Kimberly-Clark Corporation,102.83,63104233472.0,60
 KIM,Kimco Realty Corporation (HC),24.69,16406224896.0,55
 KMI,"Kinder Morgan, Inc.",32.53,72467578880.0,63
@@ -279,7 +279,7 @@ KR,Kroger Company (The),68.76,40079904768.0,65
 LHX,"L3Harris Technologies, Inc.",264.01,49158856704.0,63
 LH,Labcorp Holdings Inc.,380.37,30886043648.0,58
 LRCX,Lam Research Corporation,197.18,246311518208.0,75
-LVS,Las Vegas Sands Corp.,35.28,22120212480.0,75
+LVS,Las Vegas Sands Corp.,35.28,21189820416.0,75
 LDOS,"Leidos Holdings, Inc.",139.03,16960922624.0,75
 LEN,Lennar Corporation,64.02,15230372864.0,70
 LII,"Lennox International, Inc.",345.82,11829960704.0,70
@@ -297,7 +297,7 @@ MPC,Marathon Petroleum Corporation,359.81,97969881088.0,75
 MAR,Marriott International,402.97,103766548480.0,50
 MRSH,Marsh,207.49,98664472576.0,70
 MLM,"Martin Marietta Materials, Inc.",545.24,38776643584.0,50
-MRVL,"Marvell Technology, Inc.",175.2,157676142592.0,60
+MRVL,"Marvell Technology, Inc.",175.2,157555392512.0,60
 MAS,Masco Corporation,77.47,14933822464.0,55
 MA,Mastercard Incorporated,654.8,570446118912.0,55
 MKC,"McCormick & Company, Incorporat",47.18,12694462464.0,75
@@ -310,7 +310,7 @@ MET,"MetLife, Inc.",89.32,56132448256.0,58
 MTD,"Mettler-Toledo International, I",1666.55,33148354560.0,40
 MGM,MGM Resorts International,33.56,8491034112.0,65
 MCHP,Microchip Technology Incorporat,64.51,35107868672.0,58
-MU,"Micron Technology, Inc.",806.37,915176947712.0,85
+MU,"Micron Technology, Inc.",806.37,911726346240.0,85
 MSFT,Microsoft Corporation,452.15,3357753737216.0,80
 MAA,Mid-America Apartment Communiti,117.0,13914015744.0,50
 MRNA,"Moderna, Inc.",240.76,97416536064.0,50
@@ -326,8 +326,8 @@ NDAQ,"Nasdaq, Inc.",112.26,62300119040.0,58
 NTAP,"NetApp, Inc.",198.07,38712258560.0,70
 NFLX,"Netflix, Inc.",61.53,252662235136.0,70
 NEM,Newmont Corporation,106.12,110279188480.0,85
-NWSA,News Corporation,25.81,13825452032.0,65
-NWS,News Corporation,29.19,15635992576.0,60
+NWSA,News Corporation,25.81,13824241664.0,65
+NWS,News Corporation,29.19,15634623488.0,60
 NEE,"NextEra Energy, Inc.",82.24,172482445312.0,68
 NKE,"Nike, Inc.",31.75,47158554624.0,63
 NI,NiSource Inc,42.67,20467460096.0,55
@@ -425,7 +425,7 @@ STE,STERIS plc (Ireland),248.74,24154400768.0,68
 SYK,Stryker Corporation,290.35,110533640192.0,58
 SMCI,"Super Micro Computer, Inc.",26.06,17179465728.0,75
 SYF,Synchrony Financial,62.54,19475261440.0,68
-SNPS,"Synopsys, Inc.",480.88,91619655680.0,60
+SNPS,"Synopsys, Inc.",480.88,91506065408.0,60
 SYY,Sysco Corporation,78.66,38722019328.0,60
 TMUS,"T-Mobile US, Inc.",164.96,174737604608.0,53
 TROW,"T. Rowe Price Group, Inc.",94.13,20080369664.0,78
